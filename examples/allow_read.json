@@ -1,0 +1,15 @@
+{
+  "user_id": "user:sam",
+  "org_id": "org:salesforce",
+  "agent_id": "agent:forecast-assistant",
+  "tool_id": "tool:crm-read-account",
+  "connector_id": "connector:salesforce-crm",
+  "data_space_id": "dataspace:sales",
+  "action": "read",
+  "delegated_scopes": [
+    "scope:crm.read"
+  ],
+  "session_id": "session:read-001",
+  "justification": "User requested account summary",
+  "risk_signals": []
+}

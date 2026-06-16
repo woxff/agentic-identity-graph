@@ -1,0 +1,18 @@
+{
+  "user_id": "user:sam",
+  "org_id": "org:salesforce",
+  "agent_id": "agent:forecast-assistant",
+  "tool_id": "tool:crm-update-account",
+  "connector_id": "connector:salesforce-crm",
+  "data_space_id": "dataspace:sales",
+  "action": "write",
+  "delegated_scopes": [
+    "scope:crm.read",
+    "scope:crm.write"
+  ],
+  "session_id": "session:risky-001",
+  "justification": "User approved updating CRM account owner",
+  "risk_signals": [
+    "prompt_injection_detected"
+  ]
+}
