@@ -138,3 +138,12 @@ In a production system, the policy layer would likely integrate with OPA/Rego, C
 You can describe this project as:
 
 > Built a graph-based authorization prototype for enterprise AI agents, modeling users, agents, tools, connectors, workloads, scopes, policies, and data boundaries to evaluate safe delegated access decisions at runtime.
+
+---
+
+## Related writing
+
+The design thinking behind this project is written up on [Bounded Autonomy](https://woxff.github.io/security-blog/):
+
+- [IAM Design for Multi-Tenant AI Platforms](https://woxff.github.io/security-blog/2026/04/21/iam-for-multi-tenant-ai-platforms/) — the identity, delegation, and authorization model this graph implements.
+- [Policy as Code: Enforcing Security Guardrails with OPA and Rego](https://woxff.github.io/security-blog/2026/04/01/policy-as-code-opa-rego-security-guardrails/) — what the policy layer looks like when moved off NetworkX and onto a real engine.
